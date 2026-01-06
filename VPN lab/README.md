@@ -1,4 +1,4 @@
-# pfSense VPN Lab
+## pfSense VPN Lab
 
 This lab demonstrates how to configure and use a VPN service on pfSense by creating a Certificate Authority (CA), server certificate, and client certificate, and then connecting a Windows VM to the VPN using OpenVPN.
 
@@ -25,3 +25,4 @@ This lab demonstrates how to configure and use a VPN service on pfSense by creat
 
 ## Report
 See **VPN lab.pdf** for the full lab report, screenshots, and findings.
+>>>>>>> cbe85fbf47ce9dd06e1c20f9abbe94947a0d5bba
